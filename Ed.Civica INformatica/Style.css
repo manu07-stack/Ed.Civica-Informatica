@@ -1,0 +1,104 @@
+/* STILE GENERALE DELLA PAGINA */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    max-width: 800px;
+    margin: 30px auto;
+    background-color: #ffffff; 
+    padding: 30px;
+    border-radius: 12px; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); 
+}
+
+h1 {
+    color: #0077b6; /* Blu tecnologico */
+    text-align: center;
+    font-size: 2.2em;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #0096c7; /* Un blu un po' più chiaro per i sottotitoli */
+    border-bottom: 2px solid #0096c7; /* Linea colorata sotto i titoli di sezione */
+    padding-bottom: 8px;
+    margin-top: 30px;
+}
+
+h3 {
+    color: #2a9d8f; /* Verde scuro per i titoli minori */
+    margin-top: 20px;
+}
+
+
+p {
+    line-height: 1.6; /* Spaziatura tra le righe per non stancare gli occhi */
+    font-size: 1.1em;
+}
+
+
+.sottotitolo {
+    text-align: center;
+    color: #666666;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #e0e0e0;
+    margin: 25px 0;
+}
+
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 12px; /* Spazio tra un punto dell'elenco e l'altro */
+    font-size: 1.05em;
+    line-height: 1.5;
+}
+
+
+button {
+    background-color: #0077b6; /* Colore di sfondo blu */
+    color: #ffffff; /* Testo bianco */
+    border: none; /* Toglie il bordo brutto di default */
+    padding: 12px 20px; /* Spazio interno del pulsante */
+    font-size: 1em;
+    font-weight: bold;
+    border-radius: 8px; /* Pulsante arrotondato */
+    cursor: pointer; /* Fa comparire la manina quando ci passi sopra */
+}
+
+
+button:hover {
+    background-color: #005f73; /* Diventa un blu più scuro */
+}
+
+
+#segretoBolla, #segretoRischi, #segretoPrincipi {
+    background-color: #e8f5e9; /* Sfondo verde chiaro rilassante */
+    border-left: 5px solid #2a9d8f; /* Linea verde scuro a sinistra */
+    padding: 12px;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+
+#consigli {
+    background-color: #e3f2fd; /* Sfondo azzurro */
+    border: 1px dashed #0077b6; /* Bordo tratteggiato blu */
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
